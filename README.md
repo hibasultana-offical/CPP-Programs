@@ -66,4 +66,12 @@ This repository will grow with me throughout my college journey, reflecting my c
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/hibasultana-offical/CPP-Programs/tree/master/0054-spiral-matrix) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/hibasultana-offical/CPP-Programs/tree/master/0125-valid-palindrome) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/hibasultana-offical/CPP-Programs/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
